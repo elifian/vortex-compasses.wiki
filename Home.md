@@ -18,4 +18,6 @@ Vortex Compasses adds two compasses. The Compass of Structures finds the nearest
 
 - [Data Packs](Data-Packs): structure replacements, recipe overrides, names for modded structures and biomes.
 
+[Translating](Translating): putting Vortex Compasses into another language, the translation kit.
+
 [FAQ](FAQ) answers the short questions.
