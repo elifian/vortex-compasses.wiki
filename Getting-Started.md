@@ -19,8 +19,8 @@ Both compasses are shaped recipes on a crafting table. They unlock in the recipe
 
 | Compass | Top row | Middle row | Bottom row |
 | --- | --- | --- | --- |
-| Compass of Structures | Eye of Ender in the middle | Diamond, Compass, Diamond | Empty Map in the middle |
-| Compass of Biomes | Ender Pearl in the middle | Emerald, Compass, Emerald | Empty Map in the middle |
+| Compass of Structures | Mossy Stone Bricks, Eye of Ender, Mossy Stone Bricks | Cracked Stone Bricks, Compass, Cracked Stone Bricks | Mossy Stone Bricks, Bell, Mossy Stone Bricks |
+| Compass of Biomes | Oak, Spruce and Birch Saplings | Jungle Sapling, Compass, Acacia Sapling | Dark Oak and Cherry Saplings, Mangrove Propagule |
 
 A data pack can replace both recipes, see [Data Packs](Data-Packs).
 
